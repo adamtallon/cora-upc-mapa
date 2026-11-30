@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23",
+ "generado": "2026-11-30",
  "coleccion": "upc",
  "total_publicados": 238,
  "no_leidos": 40,
@@ -50,19 +50,6 @@
    "internacional": true
   },
   {
-   "lat": 41.384386,
-   "lon": 2.117623,
-   "tipo": "punto",
-   "bbox": null,
-   "lugar": "",
-   "pais": "Spain",
-   "doi": "doi:10.34810/DATA704",
-   "titulo": "Calibrated signals used for overlap retrievals",
-   "url": "https://doi.org/10.34810/DATA704",
-   "anio": "2023",
-   "internacional": false
-  },
-  {
    "lat": 41.568902,
    "lon": 2.023769,
    "tipo": "punto",
@@ -87,19 +74,6 @@
    "url": "https://doi.org/10.34810/DATA3315",
    "anio": "2026",
    "internacional": true
-  },
-  {
-   "lat": 41.3874,
-   "lon": 2.1686,
-   "tipo": "ciudad",
-   "bbox": null,
-   "lugar": "Barcelona",
-   "pais": "Spain",
-   "doi": "doi:10.34810/DATA211",
-   "titulo": "Estudio sobre la internacionalización de la Facultat d’Informàtica de Barcelona (UPC)",
-   "url": "https://doi.org/10.34810/DATA211",
-   "anio": "2026",
-   "internacional": false
   },
   {
    "lat": 41.3874,
@@ -283,19 +257,6 @@
    "internacional": false
   },
   {
-   "lat": 41.384386,
-   "lon": 2.117623,
-   "tipo": "punto",
-   "bbox": null,
-   "lugar": "",
-   "pais": "Spain",
-   "doi": "doi:10.34810/DATA195",
-   "titulo": "Barcelona MPL Backscatter profiles at 00:00 and 12:00 UTC, between 2015 and 2018",
-   "url": "https://doi.org/10.34810/DATA195",
-   "anio": "2022",
-   "internacional": false
-  },
-  {
    "lat": 41.275886,
    "lon": 1.986494,
    "tipo": "punto",
@@ -306,24 +267,6 @@
    "titulo": "Germination of Ustilago syntherismae ustilospores",
    "url": "https://doi.org/10.34810/DATA3048",
    "anio": "2026",
-   "internacional": false
-  },
-  {
-   "lat": 41.383959,
-   "lon": 2.113879,
-   "tipo": "area",
-   "bbox": [
-    41.383355,
-    2.113096,
-    41.384563,
-    2.114662
-   ],
-   "lugar": "",
-   "pais": "",
-   "doi": "doi:10.34810/DATA1295",
-   "titulo": "Observational dataset for one year: east and west facades of a university building in Barcelona",
-   "url": "https://doi.org/10.34810/DATA1295",
-   "anio": "2024",
    "internacional": false
   },
   {
@@ -654,24 +597,6 @@
    "internacional": false
   },
   {
-   "lat": 41.405003,
-   "lon": 2.148085,
-   "tipo": "area",
-   "bbox": [
-    41.348866,
-    2.067233,
-    41.461141,
-    2.228938
-   ],
-   "lugar": "",
-   "pais": "",
-   "doi": "doi:10.34810/DATA2627",
-   "titulo": "Barcelona's network of climate shelters: categorization, availability and proximity to residential plots",
-   "url": "https://doi.org/10.34810/DATA2627",
-   "anio": "2025",
-   "internacional": false
-  },
-  {
    "lat": 41.556426,
    "lon": 2.05881,
    "tipo": "area",
@@ -739,24 +664,6 @@
    "internacional": true
   },
   {
-   "lat": 41.405003,
-   "lon": 2.148085,
-   "tipo": "area",
-   "bbox": [
-    41.348866,
-    2.067233,
-    41.461141,
-    2.228938
-   ],
-   "lugar": "",
-   "pais": "",
-   "doi": "doi:10.34810/DATA2342",
-   "titulo": "Elaboration of Spanish public open data to assess climatic variables of the built environment",
-   "url": "https://doi.org/10.34810/DATA2342",
-   "anio": "2025",
-   "internacional": false
-  },
-  {
    "lat": 41.3874,
    "lon": 2.1686,
    "tipo": "ciudad",
@@ -794,24 +701,6 @@
    "url": "https://doi.org/10.34810/DATA3381",
    "anio": "2026",
    "internacional": true
-  },
-  {
-   "lat": 41.294213,
-   "lon": 1.03784,
-   "tipo": "area",
-   "bbox": [
-    41.268074,
-    1.009468,
-    41.320352,
-    1.066211
-   ],
-   "lugar": "",
-   "pais": "",
-   "doi": "doi:10.34810/DATA1479",
-   "titulo": "3 Years data of air temperature and relative humidity in two houses with different construction systems",
-   "url": "https://doi.org/10.34810/DATA1479",
-   "anio": "2024",
-   "internacional": false
   },
   {
    "lat": 41.383326,
@@ -997,19 +886,6 @@
    "titulo": "Present and future typical meteorological year weather files for selected locations in Catalonia",
    "url": "https://doi.org/10.34810/DATA3669",
    "anio": "2026",
-   "internacional": false
-  },
-  {
-   "lat": 41.384386,
-   "lon": 2.117623,
-   "tipo": "punto",
-   "bbox": null,
-   "lugar": "",
-   "pais": "Spain",
-   "doi": "doi:10.34810/DATA194",
-   "titulo": "Barcelona radiosounding files used in identified hygroscopicity cases, between 2015 and 2018",
-   "url": "https://doi.org/10.34810/DATA194",
-   "anio": "2022",
    "internacional": false
   },
   {
@@ -1410,16 +1286,127 @@
    "internacional": true
   },
   {
+   "lat": 41.294213,
+   "lon": 1.03784,
+   "tipo": "area",
+   "bbox": [
+    41.268074,
+    1.009468,
+    41.320352,
+    1.066211
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA1479",
+   "titulo": "3 Years data of air temperature and relative humidity in two houses with different construction systems",
+   "url": "https://doi.org/10.34810/DATA1479",
+   "anio": "2024",
+   "internacional": false
+  },
+  {
+   "lat": 41.383959,
+   "lon": 2.113879,
+   "tipo": "area",
+   "bbox": [
+    41.383355,
+    2.113096,
+    41.384563,
+    2.114662
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA1295",
+   "titulo": "Observational dataset for one year: east and west facades of a university building in Barcelona",
+   "url": "https://doi.org/10.34810/DATA1295",
+   "anio": "2024",
+   "internacional": false
+  },
+  {
+   "lat": 41.405003,
+   "lon": 2.148085,
+   "tipo": "area",
+   "bbox": [
+    41.348866,
+    2.067233,
+    41.461141,
+    2.228938
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA2627",
+   "titulo": "Barcelona's network of climate shelters: categorization, availability and proximity to residential plots",
+   "url": "https://doi.org/10.34810/DATA2627",
+   "anio": "2025",
+   "internacional": false
+  },
+  {
+   "lat": 41.405003,
+   "lon": 2.148085,
+   "tipo": "area",
+   "bbox": [
+    41.348866,
+    2.067233,
+    41.461141,
+    2.228938
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA2342",
+   "titulo": "Elaboration of Spanish public open data to assess climatic variables of the built environment",
+   "url": "https://doi.org/10.34810/DATA2342",
+   "anio": "2025",
+   "internacional": false
+  },
+  {
+   "lat": 41.384386,
+   "lon": 2.117623,
+   "tipo": "punto",
+   "bbox": null,
+   "lugar": "",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA194",
+   "titulo": "Barcelona radiosounding files used in identified hygroscopicity cases, between 2015 and 2018",
+   "url": "https://doi.org/10.34810/DATA194",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.384386,
+   "lon": 2.117623,
+   "tipo": "punto",
+   "bbox": null,
+   "lugar": "",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA195",
+   "titulo": "Barcelona MPL Backscatter profiles at 00:00 and 12:00 UTC, between 2015 and 2018",
+   "url": "https://doi.org/10.34810/DATA195",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.384386,
+   "lon": 2.117623,
+   "tipo": "punto",
+   "bbox": null,
+   "lugar": "",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA704",
+   "titulo": "Calibrated signals used for overlap retrievals",
+   "url": "https://doi.org/10.34810/DATA704",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
    "lat": 41.3874,
    "lon": 2.1686,
    "tipo": "ciudad",
    "bbox": null,
    "lugar": "Barcelona",
    "pais": "Spain",
-   "doi": "doi:10.34810/DATA2026",
-   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
-   "url": "https://doi.org/10.34810/DATA2026",
-   "anio": "2025",
+   "doi": "doi:10.34810/DATA211",
+   "titulo": "Estudio sobre la internacionalización de la Facultat d’Informàtica de Barcelona (UPC)",
+   "url": "https://doi.org/10.34810/DATA211",
+   "anio": "2026",
    "internacional": false
   },
   {
@@ -1432,6 +1419,37 @@
    "doi": "doi:10.34810/DATA3419",
    "titulo": "AIS NMEA raw messages from the Barcelona School of Nautical Studies (FNB-UPC)",
    "url": "https://doi.org/10.34810/DATA3419",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.296589,
+   "lon": 2.510889,
+   "tipo": "area",
+   "bbox": [
+    39.361961,
+    0.152775,
+    43.231217,
+    4.869003
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA2026",
+   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA2026",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "tipo": "ciudad",
+   "bbox": null,
+   "lugar": "Barcelona",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA2026",
+   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA2026",
    "anio": "2026",
    "internacional": false
   }

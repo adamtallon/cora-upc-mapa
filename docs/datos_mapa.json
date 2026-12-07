@@ -1,7 +1,7 @@
 {
- "generado": "2026-11-30",
+ "generado": "2026-12-07",
  "coleccion": "upc",
- "total_publicados": 238,
+ "total_publicados": 241,
  "no_leidos": 40,
  "con_ubicacion": 83,
  "ubicaciones": [
@@ -1232,6 +1232,50 @@
    "internacional": true
   },
   {
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "tipo": "ciudad",
+   "bbox": null,
+   "lugar": "Barcelona",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA211",
+   "titulo": "Estudio sobre la internacionalización de la Facultat d’Informàtica de Barcelona (UPC)",
+   "url": "https://doi.org/10.34810/DATA211",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.296589,
+   "lon": 2.510889,
+   "tipo": "area",
+   "bbox": [
+    39.361961,
+    0.152775,
+    43.231217,
+    4.869003
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA2026",
+   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA2026",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 41.3874,
+   "lon": 2.1686,
+   "tipo": "ciudad",
+   "bbox": null,
+   "lugar": "Barcelona",
+   "pais": "Spain",
+   "doi": "doi:10.34810/DATA2026",
+   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA2026",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
    "lat": 41.562744,
    "lon": 2.023417,
    "tipo": "area",
@@ -1397,32 +1441,6 @@
    "internacional": false
   },
   {
-   "lat": 41.3874,
-   "lon": 2.1686,
-   "tipo": "ciudad",
-   "bbox": null,
-   "lugar": "Barcelona",
-   "pais": "Spain",
-   "doi": "doi:10.34810/DATA211",
-   "titulo": "Estudio sobre la internacionalización de la Facultat d’Informàtica de Barcelona (UPC)",
-   "url": "https://doi.org/10.34810/DATA211",
-   "anio": "2026",
-   "internacional": false
-  },
-  {
-   "lat": 41.382305,
-   "lon": 2.1821,
-   "tipo": "punto",
-   "bbox": null,
-   "lugar": "",
-   "pais": "",
-   "doi": "doi:10.34810/DATA3419",
-   "titulo": "AIS NMEA raw messages from the Barcelona School of Nautical Studies (FNB-UPC)",
-   "url": "https://doi.org/10.34810/DATA3419",
-   "anio": "2026",
-   "internacional": false
-  },
-  {
    "lat": 41.296589,
    "lon": 2.510889,
    "tipo": "area",
@@ -1434,9 +1452,9 @@
    ],
    "lugar": "",
    "pais": "",
-   "doi": "doi:10.34810/DATA2026",
-   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
-   "url": "https://doi.org/10.34810/DATA2026",
+   "doi": "doi:10.34810/DATA3419",
+   "titulo": "AIS NMEA raw messages from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA3419",
    "anio": "2026",
    "internacional": false
   },
@@ -1447,9 +1465,9 @@
    "bbox": null,
    "lugar": "Barcelona",
    "pais": "Spain",
-   "doi": "doi:10.34810/DATA2026",
-   "titulo": "AIS maritime traffic data from the Barcelona School of Nautical Studies (FNB-UPC)",
-   "url": "https://doi.org/10.34810/DATA2026",
+   "doi": "doi:10.34810/DATA3419",
+   "titulo": "AIS NMEA raw messages from the Barcelona School of Nautical Studies (FNB-UPC)",
+   "url": "https://doi.org/10.34810/DATA3419",
    "anio": "2026",
    "internacional": false
   }

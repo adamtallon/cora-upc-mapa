@@ -1,12 +1,12 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "coleccion": "upc",
  "origen": {
   "nombre": "Universitat Politècnica de Catalunya",
   "lat": 41.38879,
   "lon": 2.15899
  },
- "datasets_con_colaboracion": 60,
+ "datasets_con_colaboracion": 64,
  "instituciones": [
   {
    "ror": "https://ror.org/05sd8tv96",
@@ -396,6 +396,31 @@
      "titulo": "Interdisciplinary set of indicators for the assessment of green roofs",
      "url": "https://doi.org/10.34810/DATA983",
      "anio": "2024"
+    }
+   ]
+  },
+  {
+   "ror": "https://ror.org/01fdxwh83",
+   "nombre": "University of Borås",
+   "ciudad": "Borås",
+   "pais": "Sweden",
+   "pais_codigo": "SE",
+   "lat": 57.72101,
+   "lon": 12.9401,
+   "internacional": true,
+   "n_datasets": 2,
+   "datasets": [
+    {
+     "doi": "doi:10.34810/DATA2898",
+     "titulo": "Replication data for Textile-reinforced conductive cement composites for heating and sensing applications: Effects of the structure of the conductive layer and environmental conditions",
+     "url": "https://doi.org/10.34810/DATA2898",
+     "anio": "2026"
+    },
+    {
+     "doi": "doi:10.34810/DATA4027",
+     "titulo": "Replication data for: Mechanical fibre-to-fibre recycling of cotton textile waste: effects of fabric structure, yarn type, and processing history on recovered fibre and recycled yarn quality",
+     "url": "https://doi.org/10.34810/DATA4027",
+     "anio": "2026"
     }
    ]
   },
@@ -837,6 +862,25 @@
    ]
   },
   {
+   "ror": "https://ror.org/05f8d4e86",
+   "nombre": "Polytechnique Montréal",
+   "ciudad": "Montreal",
+   "pais": "Canada",
+   "pais_codigo": "CA",
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "internacional": true,
+   "n_datasets": 1,
+   "datasets": [
+    {
+     "doi": "doi:10.34810/DATA3863",
+     "titulo": "3DGS-Matcher: TRIFFID Dataset",
+     "url": "https://doi.org/10.34810/DATA3863",
+     "anio": "2026"
+    }
+   ]
+  },
+  {
    "ror": "https://ror.org/00twb6c09",
    "nombre": "Riga Technical University",
    "ciudad": "Riga",
@@ -965,6 +1009,25 @@
      "doi": "doi:10.34810/DATA3737",
      "titulo": "Replication Data for: Assessment of the consistency between YouTube videos and scientific evidence on paediatric myopia control",
      "url": "https://doi.org/10.34810/DATA3737",
+     "anio": "2026"
+    }
+   ]
+  },
+  {
+   "ror": "https://ror.org/03q9sr818",
+   "nombre": "Universidade Federal do Pará",
+   "ciudad": "Belém",
+   "pais": "Brazil",
+   "pais_codigo": "BR",
+   "lat": -1.45583,
+   "lon": -48.50444,
+   "internacional": true,
+   "n_datasets": 1,
+   "datasets": [
+    {
+     "doi": "doi:10.34810/DATA4043",
+     "titulo": "Replication data for: Quantifying topographic effects on 3D magnetotelluric responses in the Paucarani geothermal area, Peru",
+     "url": "https://doi.org/10.34810/DATA4043",
      "anio": "2026"
     }
    ]
@@ -1103,25 +1166,6 @@
    ]
   },
   {
-   "ror": "https://ror.org/01fdxwh83",
-   "nombre": "University of Borås",
-   "ciudad": "Borås",
-   "pais": "Sweden",
-   "pais_codigo": "SE",
-   "lat": 57.72101,
-   "lon": 12.9401,
-   "internacional": true,
-   "n_datasets": 1,
-   "datasets": [
-    {
-     "doi": "doi:10.34810/DATA2898",
-     "titulo": "Replication data for Textile-reinforced conductive cement composites for heating and sensing applications: Effects of the structure of the conductive layer and environmental conditions",
-     "url": "https://doi.org/10.34810/DATA2898",
-     "anio": "2026"
-    }
-   ]
-  },
-  {
    "ror": "https://ror.org/0168r3w48",
    "nombre": "University of California San Diego",
    "ciudad": "San Diego",
@@ -1156,6 +1200,25 @@
      "titulo": "Replication data for fast quantum key distribution",
      "url": "https://doi.org/10.34810/DATA190",
      "anio": "2022"
+    }
+   ]
+  },
+  {
+   "ror": "https://ror.org/05q9m0937",
+   "nombre": "University of Klagenfurt",
+   "ciudad": "Klagenfurt",
+   "pais": "Austria",
+   "pais_codigo": "AT",
+   "lat": 46.62472,
+   "lon": 14.30528,
+   "internacional": true,
+   "n_datasets": 1,
+   "datasets": [
+    {
+     "doi": "doi:10.34810/DATA3863",
+     "titulo": "3DGS-Matcher: TRIFFID Dataset",
+     "url": "https://doi.org/10.34810/DATA3863",
+     "anio": "2026"
     }
    ]
   },
@@ -1250,6 +1313,25 @@
      "doi": "doi:10.34810/DATA1413",
      "titulo": "Characterization of ‘CCMb’ calcite from Carrara marble as reference material for microanalysis",
      "url": "https://doi.org/10.34810/DATA1413",
+     "anio": "2026"
+    }
+   ]
+  },
+  {
+   "ror": "https://ror.org/04yrqp957",
+   "nombre": "Université d'Angers",
+   "ciudad": "Angers",
+   "pais": "France",
+   "pais_codigo": "FR",
+   "lat": 47.47156,
+   "lon": -0.55202,
+   "internacional": true,
+   "n_datasets": 1,
+   "datasets": [
+    {
+     "doi": "doi:10.34810/DATA4012",
+     "titulo": "Replication Data for: The monodromy manifold of the difference Painleve equation of type A_2^(1)*",
+     "url": "https://doi.org/10.34810/DATA4012",
      "anio": "2026"
     }
    ]

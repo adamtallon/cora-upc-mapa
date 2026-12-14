@@ -328,6 +328,14 @@
    "pais": "Spain",
    "pais_codigo": "ES"
   },
+  "03q9sr818": {
+   "ciudad": "Belém",
+   "lat": -1.45583,
+   "lon": -48.50444,
+   "nombre": "Universidade Federal do Pará",
+   "pais": "Brazil",
+   "pais_codigo": "BR"
+  },
   "03taz7m60": {
    "ciudad": "Los Angeles",
    "lat": 34.05223,
@@ -408,6 +416,14 @@
    "pais": "Spain",
    "pais_codigo": "ES"
   },
+  "04yrqp957": {
+   "ciudad": "Angers",
+   "lat": 47.47156,
+   "lon": -0.55202,
+   "nombre": "Université d'Angers",
+   "pais": "France",
+   "pais_codigo": "FR"
+  },
   "04zaypm56": {
    "ciudad": "Rome",
    "lat": 41.89193,
@@ -440,6 +456,14 @@
    "pais": "Spain",
    "pais_codigo": "ES"
   },
+  "05f8d4e86": {
+   "ciudad": "Montreal",
+   "lat": 45.50884,
+   "lon": -73.58781,
+   "nombre": "Polytechnique Montréal",
+   "pais": "Canada",
+   "pais_codigo": "CA"
+  },
   "05pejbw21": {
    "ciudad": "Chengdu",
    "lat": 30.66667,
@@ -447,6 +471,14 @@
    "nombre": "Chengdu University of Technology",
    "pais": "China",
    "pais_codigo": "CN"
+  },
+  "05q9m0937": {
+   "ciudad": "Klagenfurt",
+   "lat": 46.62472,
+   "lon": 14.30528,
+   "nombre": "University of Klagenfurt",
+   "pais": "Austria",
+   "pais_codigo": "AT"
   },
   "05rdf8595": {
    "ciudad": "Vigo",
@@ -495,10 +527,12 @@
   "faculty of civil engineering, university of belgrade": "02qsmb048",
   "fundacio probitas": "",
   "heildelberg university": "04japw488",
+  "higher school of economics": "",
   "king abdullah university of science and technology": "01q3tbs38",
   "norwegian geotechnical institute": "032ksge37",
   "novotec - process safety and major accidents department": "",
   "robert bosch gmbh": "",
+  "school for marine science & technology west, new bedford, massachusetts, usa.": "",
   "telefonica gtco": "",
   "the european synchroton": "",
   "the european synchrotron": "",

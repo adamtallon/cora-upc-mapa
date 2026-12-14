@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-07",
+ "generado": "2026-12-14",
  "coleccion": "upc",
- "total_publicados": 241,
+ "total_publicados": 246,
  "no_leidos": 40,
- "con_ubicacion": 83,
+ "con_ubicacion": 86,
  "ubicaciones": [
   {
    "lat": 41.3874,
@@ -1468,6 +1468,50 @@
    "doi": "doi:10.34810/DATA3419",
    "titulo": "AIS NMEA raw messages from the Barcelona School of Nautical Studies (FNB-UPC)",
    "url": "https://doi.org/10.34810/DATA3419",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": 40.777,
+   "lon": 0.733,
+   "tipo": "punto",
+   "bbox": null,
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA3942",
+   "titulo": "Data for: Quantifying surface lateral dispersion in a small microtidal bay using UAV imagery from a dye tracer experiment",
+   "url": "https://doi.org/10.34810/DATA3942",
+   "anio": "2026",
+   "internacional": false
+  },
+  {
+   "lat": -16.1420472,
+   "lon": -70.8863176,
+   "tipo": "ciudad",
+   "bbox": null,
+   "lugar": "Paucarani",
+   "pais": "Peru",
+   "doi": "doi:10.34810/DATA4043",
+   "titulo": "Replication data for: Quantifying topographic effects on 3D magnetotelluric responses in the Paucarani geothermal area, Peru",
+   "url": "https://doi.org/10.34810/DATA4043",
+   "anio": "2026",
+   "internacional": true
+  },
+  {
+   "lat": 41.562636,
+   "lon": 2.023424,
+   "tipo": "area",
+   "bbox": [
+    41.561717,
+    2.022399,
+    41.563556,
+    2.024448
+   ],
+   "lugar": "",
+   "pais": "",
+   "doi": "doi:10.34810/DATA4027",
+   "titulo": "Replication data for: Mechanical fibre-to-fibre recycling of cotton textile waste: effects of fabric structure, yarn type, and processing history on recovered fibre and recycled yarn quality",
+   "url": "https://doi.org/10.34810/DATA4027",
    "anio": "2026",
    "internacional": false
   }
